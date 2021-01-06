@@ -9,3 +9,7 @@ Video Demo: https://youtu.be/eisK-5Tv5NI
 Users can specify their own Probe Alarms in Coho. All the probe alarms are shown in the Coho home screen, and probes that violate the user specified minimums and maximums will be shown in red.
 
 Video Demo: https://youtu.be/DmpEAVrVjoY
+
+Probe Alarms can also be configured to disable a station. For example, if pH of acid is too high, the probe alarm can disable the acid tank.
+
+Video Demo: (coming soon!)
