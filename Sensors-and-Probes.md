@@ -12,7 +12,7 @@ Video Demo: https://youtu.be/DmpEAVrVjoY
 
 Probe Alarms can also be configured to disable a station. For example, if pH of acid is too high, the probe alarm can disable the acid tank.
 
-Video Demo: (coming soon!)
+Video Demo: https://vimeo.com/498382273
 
 # Probe Images
 Probes in Coho can be assigned an image which can be uploaded by the user. This is handy for clarifying which physical sensor the user interface corresponds to.
