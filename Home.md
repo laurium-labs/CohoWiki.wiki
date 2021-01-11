@@ -1,5 +1,11 @@
 Welcome to the Coho Wiki. This living document details the features of the Coho system.
 
+Coho Control: https://cohocontrol.com/ is where you can setup exploratory simulations for predicting throughput and designing a line.
+
+http://3.82.80.40/floor/ is a Dip Line simulator
+http://52.206.238.101/floor is a FPI Line Simulator
+
+
 The pages to the right contain the content ->
 
 
