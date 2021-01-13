@@ -12,4 +12,4 @@ Fields are user-configurable fields that show up for each Carrier Run. Some exam
 
 The user can then query the carrier runs starting with any field name.
 
-Video Demo: (coming soon!)
+Video Demo: https://vimeo.com/500210879
