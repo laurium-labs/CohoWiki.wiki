@@ -15,3 +15,5 @@ Here is a video demo: https://www.youtube.com/watch?v=oexWMyocIZM
    1. `coho.user_expression` is inserted and holds what the user typed in the `min` constraint
    2. `coho.recipe_constraint.min_user_expression_id` refers to that ^
 4. When the Carrier is started, the expression is evaluated and inserted to `coho.carrier_evaluated_user_expression` and the final result is stored in `result`
+
+So for a given Carrier, you'd have to join `coho.carrier_evaluated_user_expression.user_expression_id` on `coho.recipe_constraint.min_user_expression_id`
